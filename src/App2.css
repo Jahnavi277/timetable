@@ -1,0 +1,39 @@
+table,th,td{
+    border: 3px solid aliceblue;
+    text-align: center;
+    border-collapse:collapse;
+    padding: 9px;
+}
+
+
+
+table{
+    margin-left: 190px;
+    padding: 50px;
+    width: 900px;
+    height: 550px;
+}
+#color{
+    background-color:rgb(123, 57, 129);
+ 
+
+}
+.one{
+    background-color:  rgb(52, 23, 74);
+}
+
+.two{
+    background-color: rgb(52, 23, 74);
+}
+.three{
+    background-color: rgb(52, 23, 74);
+}
+.four{
+    background-color:rgb(52, 23, 74);
+}
+.five{
+    background-color:rgb(52, 23, 74);
+}
+.six{
+    background-color:rgb(52, 23, 74);
+}
