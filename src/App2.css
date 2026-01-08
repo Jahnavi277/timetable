@@ -37,3 +37,7 @@ table{
 .six{
     background-color:rgb(52, 23, 74);
 }
+h1{
+    text-align: center;
+    margin-left: 17%;
+}
